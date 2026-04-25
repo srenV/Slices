@@ -1,0 +1,70 @@
+import { lazy, Suspense } from 'react'
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { AnimatePresence } from 'framer-motion'
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
+import ScrollToTop from './components/ScrollToTop'
+import PageTransition from './components/PageTransition'
+import ErrorBoundary from './components/ErrorBoundary'
+import LoadingSpinner from './components/LoadingSpinner'
+
+const Home = lazy(() => import('./pages/Home'))
+const Menu = lazy(() => import('./pages/Menu'))
+const About = lazy(() => import('./pages/About'))
+const Galerie = lazy(() => import('./pages/Galerie'))
+const Contact = lazy(() => import('./pages/Contact'))
+const Impressum = lazy(() => import('./pages/Impressum'))
+const Datenschutz = lazy(() => import('./pages/Datenschutz'))
+const NotFound = lazy(() => import('./pages/NotFound'))
+
+function AnimatedRoutes() {
+  const location = useLocation()
+  return (
+    <div className="flex-grow flex flex-col">
+      <AnimatePresence mode="wait">
+        <PageTransition key={location.pathname}>
+          <Routes location={location}>
+            <Route path="/" element={<Home />} />
+            <Route path="/menu" element={<Menu />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/galerie" element={<Galerie />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/impressum" element={<Impressum />} />
+            <Route path="/datenschutz" element={<Datenschutz />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </PageTransition>
+      </AnimatePresence>
+    </div>
+  )
+}
+
+function RouterAwareErrorBoundary({ children }) {
+  const { pathname } = useLocation()
+  return <ErrorBoundary key={pathname}>{children}</ErrorBoundary>
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <RouterAwareErrorBoundary>
+        <ScrollToTop />
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[150] bg-[#1a1208] text-white px-4 py-2 font-headline text-[11px] tracking-[0.15em] uppercase focus-visible:ring-2 focus-visible:ring-[#e85d2a] focus-visible:ring-offset-2 focus-visible:ring-offset-[#faf7f2]"
+        >
+          Zum Inhalt springen
+        </a>
+        <div className="min-h-screen flex flex-col bg-[#faf7f2] text-[#1a1208] transition-colors duration-300 overflow-x-hidden">
+          <Navbar />
+          <div id="main-content" className="flex-grow flex flex-col">
+            <Suspense fallback={<LoadingSpinner />}>
+              <AnimatedRoutes />
+            </Suspense>
+          </div>
+          <Footer />
+        </div>
+      </RouterAwareErrorBoundary>
+    </BrowserRouter>
+  )
+}

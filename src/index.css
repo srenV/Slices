@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #faf7f2;
+  --color-surface: #ffffff;
+  --color-surface-container: #f2ede6;
+  --color-on-background: #1a1208;
+  --color-on-surface: #2d1f0e;
+  --color-on-surface-variant: #6b5a45;
+  --color-primary: #e85d2a;
+  --color-primary-container: #ff8f5e;
+  --color-accent: #d4a017;
+  --color-accent-light: #f5d060;
+  --color-cream: #faf7f2;
+  --color-charcoal: #1a1208;
+  --color-olive: #5a6b3c;
+
+  --font-headline: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-label-caps: "Space Grotesk", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+
+  --text-label-caps: 0.6875rem;
+  --text-body-md: 1rem;
+  --text-body-lg: 1.125rem;
+  --text-headline-md: 1.5rem;
+  --text-headline-lg: 2rem;
+  --text-headline-xl: 3.5rem;
+
+  --spacing-gutter: 1.5rem;
+  --spacing-margin-edge: 2rem;
+  --spacing-stack-md: 3rem;
+  --spacing-stack-lg: 5rem;
+  --container-max: 1200px;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: white;
+  }
+}
+
+/* Glass panels */
+.glass-panel {
+  background: color-mix(in srgb, var(--color-surface) 60%, transparent);
+  backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in srgb, var(--color-on-background) 8%, transparent);
+  border-radius: 1rem;
+}
+
+.glass-panel-strong {
+  background: color-mix(in srgb, var(--color-surface) 80%, transparent);
+  backdrop-filter: blur(20px);
+  border: 1px solid color-mix(in srgb, var(--color-on-background) 10%, transparent);
+  border-radius: 1rem;
+}
+
+/* Max width container */
+.max-w-container {
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--color-on-background) 15%, transparent);
+  border-radius: 3px;
+}
+
+/* Custom animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}

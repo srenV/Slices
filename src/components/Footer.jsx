@@ -1,0 +1,81 @@
+import { Link } from 'react-router-dom'
+import { Mail, MapPin, Phone } from 'lucide-react'
+
+export default function Footer() {
+  return (
+    <footer className="w-full py-12 px-6 md:px-8 border-t border-charcoal/5 bg-[#1a1208] text-[#faf7f2]">
+      <div className="max-w-container mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
+          {/* Brand */}
+          <div className="md:col-span-1">
+            <span className="font-display text-3xl font-bold text-[#e85d2a]">Slices</span>
+            <p className="font-body text-sm text-[#faf7f2]/60 mt-2 leading-relaxed">
+              Authentische neapolitanische Pizza, handgemachte Pasta und italienische Gastfreundschaft.
+            </p>
+          </div>
+
+          {/* Navigation */}
+          <div>
+            <h4 className="font-headline uppercase tracking-[0.15em] text-xs font-bold text-[#e85d2a] mb-4">Navigation</h4>
+            <div className="flex flex-col gap-2">
+              {[
+                { to: '/', label: 'Home' },
+                { to: '/menu', label: 'Menü' },
+                { to: '/about', label: 'Über uns' },
+                { to: '/galerie', label: 'Galerie' },
+                { to: '/contact', label: 'Kontakt' },
+              ].map((link) => (
+                <Link
+                  key={link.to}
+                  to={link.to}
+                  className="font-body text-sm text-[#faf7f2]/60 hover:text-[#e85d2a] transition-colors"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          {/* Kontakt */}
+          <div>
+            <h4 className="font-headline uppercase tracking-[0.15em] text-xs font-bold text-[#e85d2a] mb-4">Kontakt</h4>
+            <div className="flex flex-col gap-3">
+              <div className="flex items-start gap-2">
+                <MapPin className="w-4 h-4 text-[#e85d2a] flex-shrink-0 mt-0.5" />
+                <span className="font-body text-sm text-[#faf7f2]/60">Musterstraße 42, 10115 Berlin</span>
+              </div>
+              <div className="flex items-start gap-2">
+                <Phone className="w-4 h-4 text-[#e85d2a] flex-shrink-0 mt-0.5" />
+                <span className="font-body text-sm text-[#faf7f2]/60">+49 30 1234 5678</span>
+              </div>
+              <div className="flex items-start gap-2">
+                <Mail className="w-4 h-4 text-[#e85d2a] flex-shrink-0 mt-0.5" />
+                <span className="font-body text-sm text-[#faf7f2]/60">ciao@slices.de</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Öffnungszeiten */}
+          <div>
+            <h4 className="font-headline uppercase tracking-[0.15em] text-xs font-bold text-[#e85d2a] mb-4">Öffnungszeiten</h4>
+            <div className="flex flex-col gap-1.5 font-body text-sm text-[#faf7f2]/60">
+              <div className="flex justify-between"><span>Mo–Fr</span><span>11:30–22:00</span></div>
+              <div className="flex justify-between"><span>Sa</span><span>12:00–23:00</span></div>
+              <div className="flex justify-between"><span>So</span><span>12:00–21:00</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
+          <span className="font-body text-xs text-[#faf7f2]/40">
+            © {new Date().getFullYear()} Slices. Alle Rechte vorbehalten.
+          </span>
+          <div className="flex gap-4">
+            <Link to="/impressum" className="font-body text-xs text-[#faf7f2]/40 hover:text-[#e85d2a] transition-colors">Impressum</Link>
+            <Link to="/datenschutz" className="font-body text-xs text-[#faf7f2]/40 hover:text-[#e85d2a] transition-colors">Datenschutz</Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  )
+}
