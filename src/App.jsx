@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
+import SoundToggle from './components/SoundToggle'
 import ScrollToTop from './components/ScrollToTop'
 import PageTransition from './components/PageTransition'
 import ErrorBoundary from './components/ErrorBoundary'
@@ -13,6 +14,8 @@ const Menu = lazy(() => import('./pages/Menu'))
 const About = lazy(() => import('./pages/About'))
 const Galerie = lazy(() => import('./pages/Galerie'))
 const Contact = lazy(() => import('./pages/Contact'))
+const Drinks = lazy(() => import('./pages/Drinks'))
+const Reviews = lazy(() => import('./pages/Reviews'))
 const Impressum = lazy(() => import('./pages/Impressum'))
 const Datenschutz = lazy(() => import('./pages/Datenschutz'))
 const NotFound = lazy(() => import('./pages/NotFound'))
@@ -29,6 +32,8 @@ function AnimatedRoutes() {
             <Route path="/about" element={<About />} />
             <Route path="/galerie" element={<Galerie />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/drinks" element={<Drinks />} />
+            <Route path="/reviews" element={<Reviews />} />
             <Route path="/impressum" element={<Impressum />} />
             <Route path="/datenschutz" element={<Datenschutz />} />
             <Route path="*" element={<NotFound />} />
@@ -63,6 +68,7 @@ export default function App() {
             </Suspense>
           </div>
           <Footer />
+          <SoundToggle />
         </div>
       </RouterAwareErrorBoundary>
     </BrowserRouter>

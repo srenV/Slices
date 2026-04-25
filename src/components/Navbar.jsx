@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 const links = [
   { to: '/', label: 'Home' },
   { to: '/menu', label: 'Menü' },
+  { to: '/drinks', label: 'La Cantina' },
   { to: '/about', label: 'Über uns' },
   { to: '/galerie', label: 'Galerie' },
 ]

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Mail, MapPin, Phone } from 'lucide-react'
+import DarkModeToggle from './DarkModeToggle'
 
 export default function Footer() {
   return (
@@ -21,8 +22,10 @@ export default function Footer() {
               {[
                 { to: '/', label: 'Home' },
                 { to: '/menu', label: 'Menü' },
+                { to: '/drinks', label: 'La Cantina' },
                 { to: '/about', label: 'Über uns' },
                 { to: '/galerie', label: 'Galerie' },
+                { to: '/reviews', label: 'Gästebuch' },
                 { to: '/contact', label: 'Kontakt' },
               ].map((link) => (
                 <Link
@@ -70,9 +73,10 @@ export default function Footer() {
           <span className="font-body text-xs text-[#faf7f2]/40">
             © {new Date().getFullYear()} Slices. Alle Rechte vorbehalten.
           </span>
-          <div className="flex gap-4">
+          <div className="flex items-center gap-4">
             <Link to="/impressum" className="font-body text-xs text-[#faf7f2]/40 hover:text-[#e85d2a] transition-colors">Impressum</Link>
             <Link to="/datenschutz" className="font-body text-xs text-[#faf7f2]/40 hover:text-[#e85d2a] transition-colors">Datenschutz</Link>
+            <DarkModeToggle />
           </div>
         </div>
       </div>
