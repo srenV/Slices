@@ -34,30 +34,34 @@ export default function Reviews() {
         description="Was unsere Gäste über Slices sagen – echte Bewertungen und Geschichten."
       />
       <motion.main
-        initial={{ opacity: 0 }}
+        initial={{ opacity: 0.01 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6 }}
         className="flex-grow flex flex-col"
       >
         <section className="relative min-h-[40vh] md:min-h-[400px] flex flex-col justify-center items-center px-4 md:px-margin-edge">
           <div className="absolute inset-0 z-0">
-            <div className="absolute inset-0 bg-gradient-to-b from-[#faf7f2]/30 via-[#faf7f2]/70 to-[#faf7f2]" />
-            <div className="absolute inset-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center" />
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80"
+              alt=""
+              className="absolute inset-0 w-full h-full object-cover opacity-10"
+            />
+            <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/70 to-background" />
           </div>
           <div className="z-10 text-center max-w-2xl mx-auto">
-            <span className="font-headline text-[11px] tracking-[0.25em] uppercase text-[#e85d2a] block mb-4">
+            <span className="font-headline text-[11px] tracking-[0.25em] uppercase text-primary block mb-4">
               Gästebuch
             </span>
-            <h1 className="font-display text-[2.5rem] md:text-[3.5rem] font-bold text-[#1a1208] leading-[1.1] mb-4">
+            <h1 className="font-display text-[2.5rem] md:text-[3.5rem] font-bold text-charcoal leading-[1.1] mb-4">
               Was unsere Gäste sagen
             </h1>
 
             <div className="flex flex-col items-center gap-2 mb-4">
               <motion.span
-                initial={{ opacity: 0, scale: 0.5 }}
+                initial={{ opacity: 0.01, scale: 0.5 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: 0.3 }}
-                className="font-display text-5xl font-bold text-[#1a1208]"
+                className="font-display text-5xl font-bold text-charcoal"
               >
                 {average}
               </motion.span>
@@ -66,12 +70,12 @@ export default function Reviews() {
                   <Star
                     key={i}
                     className={`w-5 h-5 ${
-                      i < Math.round(average) ? 'text-[#e85d2a] fill-[#e85d2a]' : 'text-[#1a1208]/10'
+                      i < Math.round(average) ? 'text-primary fill-primary' : 'text-charcoal/10'
                     }`}
                   />
                 ))}
               </div>
-              <span className="font-body text-sm text-[#6b5a45]">
+              <span className="font-body text-sm text-on-surface-variant">
                 Basierend auf {reviews.length} Google-Bewertungen
               </span>
             </div>
@@ -82,12 +86,14 @@ export default function Reviews() {
           <div className="flex flex-wrap justify-center gap-2">
             {filters.map((f) => (
               <button
+                type="button"
                 key={f}
                 onClick={() => { setActiveFilter(f); setVisibleCount(6) }}
+                aria-pressed={activeFilter === f}
                 className={`px-4 py-2 rounded-full font-headline text-[11px] tracking-[0.1em] uppercase transition-colors ${
                   activeFilter === f
-                    ? 'bg-[#e85d2a] text-white'
-                    : 'bg-[#1a1208]/5 text-[#6b5a45] hover:bg-[#1a1208]/10'
+                    ? 'bg-primary text-charcoal'
+                    : 'bg-charcoal/5 text-on-surface-variant hover:bg-charcoal/10'
                 }`}
               >
                 {f}
@@ -108,8 +114,9 @@ export default function Reviews() {
           {hasMore && (
             <div className="flex justify-center mt-10">
               <button
+                type="button"
                 onClick={handleLoadMore}
-                className="inline-flex items-center gap-2 bg-[#1a1208] text-white font-headline text-[11px] tracking-[0.15em] uppercase px-6 py-3 rounded-full hover:bg-[#e85d2a] transition-colors duration-300"
+                className="inline-flex items-center gap-2 bg-charcoal text-background font-headline text-[11px] tracking-[0.15em] uppercase px-6 py-3 rounded-full hover:bg-primary transition-colors duration-300"
               >
                 Mehr laden
               </button>
@@ -118,7 +125,7 @@ export default function Reviews() {
 
           {filtered.length === 0 && (
             <div className="text-center py-20">
-              <p className="font-body text-[#6b5a45]">Keine Bewertungen in dieser Kategorie.</p>
+              <p className="font-body text-on-surface-variant">Keine Bewertungen in dieser Kategorie.</p>
             </div>
           )}
         </section>

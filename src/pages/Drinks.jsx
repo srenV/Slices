@@ -21,29 +21,31 @@ export default function Drinks() {
         description="Unsere Getränkekarte – ausgewählte italienische Weine, Aperitivi, Craft Beer und Digestivi."
       />
       <motion.main
-        initial={{ opacity: 0 }}
+        initial={{ opacity: 0.01 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6 }}
         className="flex-grow flex flex-col"
       >
         <section className="relative min-h-[50vh] md:min-h-[500px] flex flex-col justify-center items-center px-4 md:px-margin-edge overflow-hidden">
           <div className="absolute inset-0 z-0">
-            <motion.div
+            <motion.img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80"
+              alt=""
               initial={{ scale: 1.1 }}
               animate={{ scale: 1 }}
               transition={{ duration: 1.5 }}
-              className="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center"
+              className="absolute inset-0 w-full h-full object-cover opacity-20"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-[#faf7f2]/40 via-[#faf7f2]/80 to-[#faf7f2]" />
+            <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/80 to-background" />
           </div>
           <div className="z-10 text-center max-w-2xl mx-auto">
-            <span className="font-headline text-[11px] tracking-[0.25em] uppercase text-[#e85d2a] block mb-4">
+            <span className="font-headline text-[11px] tracking-[0.25em] uppercase text-primary block mb-4">
               Getränkekarte
             </span>
-            <h1 className="font-display text-[2.5rem] md:text-[3.5rem] font-bold text-[#1a1208] leading-[1.1] mb-4">
+            <h1 className="font-display text-[2.5rem] md:text-[3.5rem] font-bold text-charcoal leading-[1.1] mb-4">
               La Cantina
             </h1>
-            <p className="font-body text-lg text-[#6b5a45] max-w-lg mx-auto">
+            <p className="font-body text-lg text-on-surface-variant max-w-lg mx-auto">
               Ausgewählte Weine aus Italien, klassische Aperitivi, Craft Beer und hausgemachte Limonata.
             </p>
           </div>
@@ -59,7 +61,7 @@ export default function Drinks() {
           <AnimatePresence mode="wait">
             <motion.div
               key={activeCategory}
-              initial={{ opacity: 0, y: 10 }}
+              initial={{ opacity: 0.01, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -10 }}
               transition={{ duration: 0.3 }}
@@ -73,7 +75,7 @@ export default function Drinks() {
 
           {filtered.length === 0 && (
             <div className="text-center py-20">
-              <p className="font-body text-[#6b5a45]">In dieser Kategorie gibt es noch keine Einträge.</p>
+              <p className="font-body text-on-surface-variant">In dieser Kategorie gibt es noch keine Einträge.</p>
             </div>
           )}
         </section>

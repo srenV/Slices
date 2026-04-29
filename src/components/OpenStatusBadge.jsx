@@ -51,13 +51,13 @@ export default function OpenStatusBadge() {
 
   const colors = {
     open: 'bg-green-600 text-white',
-    closing: 'bg-[#e85d2a] text-white',
-    closed: 'bg-[#6b5a45]/20 text-[#6b5a45]',
+    closing: 'bg-primary text-charcoal',
+    closed: 'bg-on-surface-variant/20 text-on-surface-variant',
   }
 
   return (
     <motion.span
-      initial={{ opacity: 0, scale: 0.9 }}
+      initial={{ opacity: 0.01, scale: 0.9 }}
       animate={{ opacity: 1, scale: 1 }}
       className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-[11px] font-headline tracking-[0.1em] uppercase ${colors[status.state]}`}
     >

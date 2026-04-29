@@ -48,7 +48,7 @@ export const galleryImages = [
   },
   {
     id: 'dt1',
-    src: 'https://images.unsplash.com/photo-1593560708920-61dd98c163a4?auto=format&fit=crop&w=800&q=80',
+    src: 'https://images.unsplash.com/photo-1542834369-f10ebf06d3e0?auto=format&fit=crop&w=800&q=80',
     width: 800,
     height: 1100,
     alt: 'Pizzabäcker beim Belegen',
@@ -64,7 +64,7 @@ export const galleryImages = [
   },
   {
     id: 'dt2',
-    src: 'https://images.unsplash.com/photo-1590947132387-01cc4c3c9e6b?auto=format&fit=crop&w=800&q=80',
+    src: 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80',
     width: 800,
     height: 1000,
     alt: 'Frische Zutaten — Basilikum und Tomaten',
@@ -72,7 +72,7 @@ export const galleryImages = [
   },
   {
     id: 'in3',
-    src: 'https://images.unsplash.com/photo-1414235077428-338989a82c5a?auto=format&fit=crop&w=1200&q=80',
+    src: 'https://images.unsplash.com/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&w=1200&q=80',
     width: 1200,
     height: 800,
     alt: 'Gedeckter Tisch für ein Abendessen',
@@ -96,7 +96,7 @@ export const galleryImages = [
   },
   {
     id: 'in4',
-    src: 'https://images.unsplash.com/photo-1466978913421-dad2ebd01d2f?auto=format&fit=crop&w=1200&q=80',
+    src: 'https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=80',
     width: 1200,
     height: 800,
     alt: 'Abendstimmung im Restaurant — Kerzenlicht',

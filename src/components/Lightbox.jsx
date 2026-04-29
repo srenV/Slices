@@ -65,7 +65,7 @@ export default function Lightbox({ images, isOpen, onClose, startIndex = 0 }) {
     <AnimatePresence>
       {isOpen && (
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={{ opacity: 0.01 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.3 }}
@@ -77,6 +77,7 @@ export default function Lightbox({ images, isOpen, onClose, startIndex = 0 }) {
           data-lightbox-container
         >
           <button
+            type="button"
             ref={closeBtnRef}
             onClick={onClose}
             className="absolute top-6 right-6 text-white/70 hover:text-white transition-colors z-10 focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
@@ -91,6 +92,7 @@ export default function Lightbox({ images, isOpen, onClose, startIndex = 0 }) {
 
           {images.length > 1 && (
             <button
+              type="button"
               onClick={(e) => { e.stopPropagation(); goPrev() }}
               className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 text-white/50 hover:text-white transition-colors z-10 focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
               aria-label="Vorheriges"
@@ -101,7 +103,7 @@ export default function Lightbox({ images, isOpen, onClose, startIndex = 0 }) {
 
           <motion.div
             key={index}
-            initial={{ opacity: 0, scale: 0.95 }}
+            initial={{ opacity: 0.01, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.95 }}
             transition={{ duration: 0.3 }}
@@ -117,6 +119,7 @@ export default function Lightbox({ images, isOpen, onClose, startIndex = 0 }) {
 
           {images.length > 1 && (
             <button
+              type="button"
               onClick={(e) => { e.stopPropagation(); goNext() }}
               className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 text-white/50 hover:text-white transition-colors z-10 focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
               aria-label="Nächstes"

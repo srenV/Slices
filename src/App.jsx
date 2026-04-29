@@ -56,11 +56,11 @@ export default function App() {
         <ScrollToTop />
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[150] bg-[#1a1208] text-white px-4 py-2 font-headline text-[11px] tracking-[0.15em] uppercase focus-visible:ring-2 focus-visible:ring-[#e85d2a] focus-visible:ring-offset-2 focus-visible:ring-offset-[#faf7f2]"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[150] bg-charcoal text-background px-4 py-2 font-headline text-[11px] tracking-[0.15em] uppercase focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         >
           Zum Inhalt springen
         </a>
-        <div className="min-h-screen flex flex-col bg-[#faf7f2] text-[#1a1208] transition-colors duration-300 overflow-x-hidden">
+        <div className="min-h-screen flex flex-col bg-background text-on-background transition-colors duration-300 overflow-x-hidden">
           <Navbar />
           <div id="main-content" className="flex-grow flex flex-col">
             <Suspense fallback={<LoadingSpinner />}>

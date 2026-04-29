@@ -14,16 +14,16 @@ export default function PizzaLoader() {
             repeat: Infinity,
             ease: 'easeInOut',
           }}
-          className="w-16 h-16 rounded-full bg-[#e85d2a]/20 border-2 border-[#e85d2a]/40 flex items-center justify-center"
+          className="w-16 h-16 rounded-full bg-primary/20 border-2 border-primary/40 flex items-center justify-center"
         >
           <motion.div
             animate={{ rotate: 360 }}
             transition={{ duration: 3, repeat: Infinity, ease: 'linear' }}
-            className="w-10 h-10 rounded-full border-2 border-dashed border-[#e85d2a]"
+            className="w-10 h-10 rounded-full border-2 border-dashed border-primary"
           />
         </motion.div>
       </div>
-      <span className="font-headline text-[11px] tracking-[0.15em] uppercase text-[#6b5a45]">
+      <span className="font-headline text-[11px] tracking-[0.15em] uppercase text-on-surface-variant">
         Einen Moment...
       </span>
     </div>

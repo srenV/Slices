@@ -34,6 +34,7 @@ export default function SoundToggle() {
         preload="none"
       />
       <motion.button
+        type="button"
         onClick={toggle}
         initial={false}
         animate={{ scale: enabled ? 1.1 : 1 }}
@@ -42,15 +43,15 @@ export default function SoundToggle() {
         aria-label={enabled ? 'Sound ausschalten' : 'Sound einschalten'}
         className={`fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-colors ${
           enabled
-            ? 'bg-[#e85d2a] text-white'
-            : 'bg-white text-[#1a1208]'
+            ? 'bg-primary text-charcoal'
+            : 'bg-surface text-charcoal'
         }`}
       >
         <AnimatePresence mode="wait">
           {enabled ? (
             <motion.div
               key="on"
-              initial={{ opacity: 0, rotate: -90 }}
+              initial={{ opacity: 0.01, rotate: -90 }}
               animate={{ opacity: 1, rotate: 0 }}
               exit={{ opacity: 0, rotate: 90 }}
             >
@@ -59,7 +60,7 @@ export default function SoundToggle() {
           ) : (
             <motion.div
               key="off"
-              initial={{ opacity: 0, rotate: 90 }}
+              initial={{ opacity: 0.01, rotate: 90 }}
               animate={{ opacity: 1, rotate: 0 }}
               exit={{ opacity: 0, rotate: -90 }}
             >
