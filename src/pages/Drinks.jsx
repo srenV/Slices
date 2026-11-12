@@ -29,7 +29,7 @@ export default function Drinks() {
         <section className="relative min-h-[50vh] md:min-h-[500px] flex flex-col justify-center items-center px-4 md:px-margin-edge overflow-hidden">
           <div className="absolute inset-0 z-0">
             <motion.img
-              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80"
+              src="/images/unsplash/photo-1414235077428-338989a2e8c0-w1600.webp"
               alt=""
               initial={{ scale: 1.1 }}
               animate={{ scale: 1 }}

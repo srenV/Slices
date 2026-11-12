@@ -80,11 +80,11 @@ export default function Footer() {
 
         <div className="border-t border-cream/10 dark:border-on-background/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
           <span className="font-body text-xs text-cream/40 dark:text-on-background/40">
-            © {new Date().getFullYear()} Slices. Alle Rechte vorbehalten.
+            © {new Date().getFullYear()} Slices · Demo-Projekt, kein echtes Restaurant
           </span>
           <div className="flex items-center gap-4">
-            <Link to="/impressum" className="font-body text-xs text-cream/40 dark:text-on-background/40 hover:text-primary transition-colors">Impressum</Link>
-            <Link to="/datenschutz" className="font-body text-xs text-cream/40 dark:text-on-background/40 hover:text-primary transition-colors">Datenschutz</Link>
+            <a href="https://srenv.vercel.app/impressum" target="_blank" rel="noopener noreferrer" className="font-body text-xs text-cream/40 dark:text-on-background/40 hover:text-primary transition-colors">Impressum</a>
+            <a href="https://srenv.vercel.app/legal" target="_blank" rel="noopener noreferrer" className="font-body text-xs text-cream/40 dark:text-on-background/40 hover:text-primary transition-colors">Datenschutz</a>
             <DarkModeToggle />
           </div>
         </div>

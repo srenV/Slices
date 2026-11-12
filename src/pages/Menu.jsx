@@ -42,7 +42,7 @@ export default function MenuPage() {
         <section className="relative min-h-[60vh] md:min-h-[700px] flex flex-col justify-center items-center px-4 md:px-margin-edge">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1600&q=80"
+              src="/images/unsplash/photo-1574071318508-1cdbab80d002-w1600.webp"
               alt=""
               className="absolute inset-0 w-full h-full object-cover opacity-10"
             />

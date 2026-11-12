@@ -42,7 +42,7 @@ export default function Reviews() {
         <section className="relative min-h-[40vh] md:min-h-[400px] flex flex-col justify-center items-center px-4 md:px-margin-edge">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80"
+              src="/images/unsplash/photo-1517248135467-4c7edcad34c4-w1600.webp"
               alt=""
               className="absolute inset-0 w-full h-full object-cover opacity-10"
             />

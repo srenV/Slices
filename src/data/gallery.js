@@ -8,7 +8,7 @@ export const categories = [
 export const galleryImages = [
   {
     id: 'pz1',
-    src: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1574071318508-1cdbab80d002-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Neapolitanische Margherita aus dem Holzofen',
@@ -16,7 +16,7 @@ export const galleryImages = [
   },
   {
     id: 'pz2',
-    src: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80',
+    src: '/images/unsplash/photo-1565299624946-b28f40a0ae38-w800.webp',
     width: 800,
     height: 1200,
     alt: 'Pizza mit Prosciutto und Rucola',
@@ -24,7 +24,7 @@ export const galleryImages = [
   },
   {
     id: 'pz3',
-    src: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1513104890138-7c749659a591-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Frische Pizza mit blubberndem Käse',
@@ -32,7 +32,7 @@ export const galleryImages = [
   },
   {
     id: 'in1',
-    src: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1555396273-367ea4eb4db5-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Gemütliches Restaurantinterieur',
@@ -40,7 +40,7 @@ export const galleryImages = [
   },
   {
     id: 'in2',
-    src: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80',
+    src: '/images/unsplash/photo-1559339352-11d035aa65de-w800.webp',
     width: 800,
     height: 1100,
     alt: 'Bar mit Weinflaschen und Aperol Spritz',
@@ -48,7 +48,7 @@ export const galleryImages = [
   },
   {
     id: 'dt1',
-    src: 'https://images.unsplash.com/photo-1542834369-f10ebf06d3e0?auto=format&fit=crop&w=800&q=80',
+    src: '/images/unsplash/photo-1542834369-f10ebf06d3e0-w800.webp',
     width: 800,
     height: 1100,
     alt: 'Pizzabäcker beim Belegen',
@@ -56,7 +56,7 @@ export const galleryImages = [
   },
   {
     id: 'pz4',
-    src: 'https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1571407970349-bc81e7e96d47-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Pizza im Holzofen — perfekt gebacken',
@@ -64,7 +64,7 @@ export const galleryImages = [
   },
   {
     id: 'dt2',
-    src: 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80',
+    src: '/images/unsplash/photo-1565958011703-44f9829ba187-w800.webp',
     width: 800,
     height: 1000,
     alt: 'Frische Zutaten — Basilikum und Tomaten',
@@ -72,7 +72,7 @@ export const galleryImages = [
   },
   {
     id: 'in3',
-    src: 'https://images.unsplash.com/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1525610553991-2bede1a236e2-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Gedeckter Tisch für ein Abendessen',
@@ -80,7 +80,7 @@ export const galleryImages = [
   },
   {
     id: 'pz5',
-    src: 'https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=800&q=80',
+    src: '/images/unsplash/photo-1604382354936-07c5d9983bd3-w800.webp',
     width: 800,
     height: 1100,
     alt: 'Trüffel-Pizza mit Honig und Rucola',
@@ -88,7 +88,7 @@ export const galleryImages = [
   },
   {
     id: 'dt3',
-    src: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1504674900247-0877df9cc836-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Frische Zutaten — Qualität vom Erzeuger',
@@ -96,7 +96,7 @@ export const galleryImages = [
   },
   {
     id: 'in4',
-    src: 'https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1528605248644-14dd04022da1-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Abendstimmung im Restaurant — Kerzenlicht',

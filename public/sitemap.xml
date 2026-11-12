@@ -35,14 +35,4 @@
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
-  <url>
-    <loc>https://slices.de/impressum</loc>
-    <priority>0.3</priority>
-    <changefreq>yearly</changefreq>
-  </url>
-  <url>
-    <loc>https://slices.de/datenschutz</loc>
-    <priority>0.3</priority>
-    <changefreq>yearly</changefreq>
-  </url>
 </urlset>

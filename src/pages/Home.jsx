@@ -40,7 +40,7 @@ export default function Home() {
         <section className="relative min-h-[90vh] md:min-h-[921px] flex flex-col justify-center items-center px-4 md:px-margin-edge">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=80"
+              src="/images/unsplash/photo-1513104890138-7c749659a591-w1600.webp"
               alt=""
               className="absolute inset-0 w-full h-full object-cover opacity-15"
             />
@@ -193,7 +193,7 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
               <div className="relative h-[280px] md:h-[400px] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+                  src="/images/unsplash/photo-1555396273-367ea4eb4db5-w800.webp"
                   alt="Pizzeria Innenraum"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />

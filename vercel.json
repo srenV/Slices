@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/impressum", "destination": "https://srenv.vercel.app/impressum", "permanent": true },
+    { "source": "/datenschutz", "destination": "https://srenv.vercel.app/legal", "permanent": true }
+  ],
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}

@@ -39,7 +39,7 @@ export default function About() {
         <section className="relative min-h-[70vh] md:min-h-[800px] flex flex-col justify-center items-center px-4 md:px-margin-edge">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80"
+              src="/images/unsplash/photo-1555396273-367ea4eb4db5-w1600.webp"
               alt=""
               className="absolute inset-0 w-full h-full object-cover opacity-15"
             />
@@ -98,7 +98,7 @@ export default function About() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
               <div className="relative h-[300px] md:h-[500px] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1542834369-f10ebf06d3e0?auto=format&fit=crop&w=800&q=80"
+                  src="/images/unsplash/photo-1542834369-f10ebf06d3e0-w800.webp"
                   alt="Pizzabäcker im Holzofen"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />

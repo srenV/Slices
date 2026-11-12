@@ -74,8 +74,8 @@ src/
 | `/about` | Über uns | Count-Up-Animation, Story, Timeline |
 | `/contact` | Kontakt | Leaflet-Karte, Öffnungsstatus, Reservierungsformular |
 | `/reviews` | Gästebuch | ⌀-Rating, Filter-Tags, Masonry, „Mehr laden" |
-| `/impressum` | Impressum | Rechtliche Angaben |
-| `/datenschutz` | Datenschutz | DSGVO-Erklärung |
+| `/impressum` | – | Weiterleitung auf srenv.vercel.app/impressum (Demo-Projekt) |
+| `/datenschutz` | – | Weiterleitung auf srenv.vercel.app/legal (Demo-Projekt) |
 | `*` | 404 | „Mamma mia!" — Fallback-Seite |
 
 ---
